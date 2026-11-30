@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T20:20:32.163170+00:00",
+  "generated_at": "2026-11-30T07:48:22.032552+00:00",
   "sources": {
     "easa": {
       "repo": "portiz7/czib-fetch-easa",
-      "fetched_at": "2026-11-29T20:20:32.163170+00:00"
+      "fetched_at": "2026-11-30T07:48:22.032552+00:00"
     },
     "safeairspace": {
       "repo": "portiz7/czib-fetch-opsgroup",
-      "fetched_at": "2026-11-29T15:06:46.572166+00:00"
+      "fetched_at": "2026-11-30T06:23:28.030963+00:00"
     }
   },
   "firs": {
